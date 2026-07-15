@@ -1,0 +1,367 @@
+/* =====================================
+   FAQ FONTALK
+===================================== */
+
+body{
+    background:#f8f9fc;
+}
+
+/* HERO */
+
+.faq-search{
+    max-width:650px;
+    margin:auto;
+}
+
+.faq-search input{
+    height:60px;
+    border-radius:50px;
+    border:none;
+    padding:0 25px;
+    font-size:17px;
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+}
+
+/* Titre */
+
+.section-title{
+    font-size:42px;
+    font-weight:700;
+    color:#6222CC;
+}
+
+/* ==============================
+   FILTRES
+============================== */
+
+.faq-categories{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+
+}
+
+.faq-filter{
+
+    border:none;
+    background:white;
+    color:#555;
+    padding:12px 25px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.faq-filter:hover{
+
+    background:#6222CC;
+    color:white;
+
+}
+
+.faq-filter.active{
+
+    background:linear-gradient(45deg,#6222CC,#8A2BE2);
+    color:white;
+
+}
+
+/* ==============================
+   CATEGORIES
+============================== */
+
+.faq-category{
+
+    margin-bottom:70px;
+
+}
+
+.faq-title{
+
+    font-size:32px;
+    font-weight:700;
+    color:#6222CC;
+    margin-bottom:30px;
+
+}
+
+.faq-title i{
+
+    margin-right:10px;
+
+}
+
+/* ==============================
+   ACCORDEON
+============================== */
+
+.faq-item{
+
+    background:white;
+    border-radius:18px;
+    margin-bottom:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.faq-item:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.faq-question{
+
+    width:100%;
+    background:none;
+    border:none;
+    text-align:left;
+    padding:22px 28px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+
+}
+
+.faq-question i{
+
+    transition:.35s;
+
+}
+
+.faq-item.active .faq-question i{
+
+    transform:rotate(45deg);
+
+}
+
+.faq-answer{
+
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .45s ease;
+    background:#fafafa;
+
+}
+
+.faq-item.active .faq-answer{
+
+    max-height:700px;
+
+}
+
+.faq-answer p{
+
+    padding:0 28px 25px;
+    margin:0;
+    line-height:1.8;
+    color:#666;
+
+}
+
+.faq-answer ul{
+
+    padding:0 50px 20px;
+
+}
+
+.faq-answer li{
+
+    margin-bottom:10px;
+
+}
+
+/* ==============================
+   Cartes d'exercices
+============================== */
+
+.exercise-card{
+
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    margin-bottom:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.exercise-card:hover{
+
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+.exercise-card i{
+
+    font-size:34px;
+    color:#6222CC;
+    margin-bottom:15px;
+
+}
+
+.exercise-card h5{
+
+    font-weight:700;
+    margin-bottom:10px;
+
+}
+
+.exercise-card p{
+
+    color:#666;
+    margin:0;
+
+}
+
+/* ==============================
+   CONTACT
+============================== */
+
+.faq-contact{
+
+    background:linear-gradient(135deg,#6222CC,#8A2BE2);
+    color:white;
+    padding:80px 30px;
+    border-radius:30px;
+
+}
+
+.faq-contact h2{
+
+    font-weight:700;
+
+}
+
+.faq-contact p{
+
+    opacity:.95;
+
+}
+
+.faq-contact .btn{
+
+    background:white;
+    color:#6222CC;
+    font-weight:700;
+
+}
+
+.faq-contact .btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ==============================
+   Animation
+============================== */
+
+.faq-item{
+
+    animation:fadeUp .5s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==============================
+   Responsive
+============================== */
+
+@media(max-width:992px){
+
+.section-title{
+
+font-size:34px;
+
+}
+
+.faq-title{
+
+font-size:28px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.faq-question{
+
+font-size:16px;
+padding:18px;
+
+}
+
+.faq-answer p{
+
+padding:0 18px 18px;
+
+}
+
+.faq-filter{
+
+width:100%;
+
+}
+
+.faq-search input{
+
+height:52px;
+
+}
+
+.faq-contact{
+
+padding:50px 20px;
+
+}
+
+.section-title{
+
+font-size:28px;
+
+}
+
+.faq-title{
+
+font-size:24px;
+
+}
+
+}
+
+/* Défilement fluide */
+
+html{
+
+scroll-behavior:smooth;
+
+}
